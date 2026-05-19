@@ -1,0 +1,2 @@
+"/* Rounded Arched Shape - Manyavar Signature */\n.arch-card {\n  border-radius: 160px 160px 0px 0px;\n  overflow: hidden;\n  border: 1.5px solid var(--color-gold);\n  transition: var(--transition-smooth);\n  position: relative;\n  aspect-ratio: 0.82;\n}\n
+<truncated 1914 bytes>
